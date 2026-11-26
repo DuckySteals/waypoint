@@ -1,0 +1,5 @@
+# Data lives only on each device
+
+All of Waypoint's data is one store saved in the browser's localStorage. There's no server, account or sync. It's personal financial and military data for one person, and having no backend means nothing to breach, pay for or keep running. The cost: each device (phone, PC) has its own copy, and data moves only through a manual backup or a restore link ([0003](./0003-restore-links-are-encrypted.md)). Because there's no server-side copy to fix, saved data is repaired as it's read: the schemas in `src/store.ts` give missing or broken fields their defaults and drop broken list items, and data that can't be read at all is kept under a separate localStorage key, never discarded. One-off data fixes ship as keyed migrations (`MIGRATIONS`).
+
+**Amended 2026-11-24 by [0006](./0006-pc-copy-through-the-aware-server.md):** a paired phone also sends an encrypted, read-only PC copy through an inbox on the Aware server. The phone's data is still the only real copy, and there's still no account and no two-way sync.

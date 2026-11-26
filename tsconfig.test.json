@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "node_modules/.tmp/test.tsbuildinfo",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "preserve",
+    "jsxImportSource": "@solidjs/web",
+    "types": ["node", "vite/client"]
+  },
+  // Tests import app modules, so those are checked here too (with Node types); the app project checks them without.
+  "include": ["src"],
+  "exclude": ["src/sw.ts"]
+}

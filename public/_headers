@@ -1,0 +1,9 @@
+# Every response: the browser runs only Waypoint's own code (ADR 0005).
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'__CONNECT_SRC__; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(self), geolocation=(), payment=(), usb=()
+
+/restore/*
+  Cache-Control: no-store

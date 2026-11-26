@@ -1,0 +1,3 @@
+#!/bin/sh
+# The GitHub repo is public: block any push whose files or messages hold personal details.
+exec node scripts/privacy-check.ts

@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "node_modules/.tmp/node.tsbuildinfo",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowImportingTsExtensions": true,
+    "lib": ["ES2023", "DOM"], // DOM: page.evaluate callbacks in scripts/snapshot.ts run in the browser
+    "types": ["node"],
+    // eslint-plugin-solid's published rule types don't satisfy ESLint's Plugin type under this flag.
+    // It stays on for the app and the service worker.
+    "exactOptionalPropertyTypes": false
+  },
+  "include": ["vite.config.ts", "eslint.config.ts", "scripts", "server", "src/domain/restore-link.ts", "src/domain/pc-copy.ts", "src/domain/email-task.ts", "src/domain/inbox.ts", "src/domain/data.ts"]
+}

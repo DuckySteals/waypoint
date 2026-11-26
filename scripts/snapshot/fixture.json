@@ -1,0 +1,359 @@
+{
+ "v": 1,
+ "theme": "dark",
+ "incomes": [
+  {
+   "id": "i1",
+   "name": "Job",
+   "kind": "job",
+   "freq": "weekly",
+   "hourly": true,
+   "rate": 18,
+   "hours": 32,
+   "gross": 0,
+   "deductions": [
+    {
+     "id": "d1",
+     "name": "Federal tax",
+     "amount": 40
+    },
+    {
+     "id": "d2",
+     "name": "TSP",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "name": "Drill",
+   "kind": "guard",
+   "freq": "monthly",
+   "hourly": false,
+   "rate": 0,
+   "hours": 0,
+   "gross": 250,
+   "deductions": [
+    {
+     "id": "d3",
+     "name": "Federal tax",
+     "amount": 10
+    }
+   ]
+  }
+ ],
+ "debts": [
+  {
+   "id": "x1",
+   "name": "Card A",
+   "type": "Credit card",
+   "balance": 900,
+   "apr": 24,
+   "minPayment": 40,
+   "opened": "2024-01-01",
+   "scra": "n/a",
+   "note": ""
+  },
+  {
+   "id": "x2",
+   "name": "Car",
+   "type": "Car loan",
+   "balance": 5000,
+   "apr": 7,
+   "minPayment": 200,
+   "opened": "2025-06-01",
+   "scra": "applied",
+   "note": ""
+  }
+ ],
+ "serviceStart": "2025-01-01",
+ "categories": [
+  {
+   "id": "c1",
+   "name": "Housing",
+   "limit": 500,
+   "bucket": "housing"
+  },
+  {
+   "id": "c2",
+   "name": "Food",
+   "limit": 300,
+   "bucket": "other"
+  },
+  {
+   "id": "c3",
+   "name": "Gas",
+   "limit": 120,
+   "bucket": "transport"
+  },
+  {
+   "id": "c4",
+   "name": "Savings",
+   "limit": 100,
+   "bucket": "savings"
+  },
+  {
+   "id": "c9",
+   "name": "Shopping",
+   "limit": 200,
+   "bucket": "other"
+  }
+ ],
+ "incomeCategories": [
+  "Gift",
+  "Other income"
+ ],
+ "txns": [
+  {
+   "id": "t1",
+   "date": "2026-11-03",
+   "kind": "out",
+   "amount": 500,
+   "category": "Housing",
+   "note": "rent"
+  },
+  {
+   "id": "t2",
+   "date": "2026-11-05",
+   "kind": "out",
+   "amount": 42.5,
+   "category": "Food",
+   "note": ""
+  },
+  {
+   "id": "t3",
+   "date": "2026-11-10",
+   "kind": "in",
+   "amount": 75,
+   "category": "Gift",
+   "note": "bday"
+  },
+  {
+   "id": "t4",
+   "date": "2026-10-20",
+   "kind": "out",
+   "amount": 30,
+   "category": "Gas",
+   "note": ""
+  }
+ ],
+ "bills": [
+  {
+   "id": "b1",
+   "name": "Phone",
+   "amount": 45,
+   "day": 3
+  },
+  {
+   "id": "b2",
+   "name": "Insurance",
+   "amount": 110,
+   "day": 31
+  },
+  {
+   "id": "b3",
+   "name": "Rent",
+   "amount": 500,
+   "day": 15
+  }
+ ],
+ "goals": [
+  {
+   "id": "g1",
+   "name": "Emergency fund",
+   "target": 1000,
+   "saved": 250,
+   "due": "2027-06-01"
+  }
+ ],
+ "program": {
+  "name": "Test AAS",
+  "school": "Test College",
+  "totalCredits": 60,
+  "creditsDone": 6
+ },
+ "semesters": [
+  {
+   "id": "s1",
+   "name": "Spring 2027",
+   "start": "2027-01-11",
+   "due": "2026-12-17",
+   "credits": 12,
+   "perCredit": 200,
+   "feePerCredit": 1,
+   "flatFees": 50,
+   "books": 300,
+   "saved": 400,
+   "funding": [
+    {
+     "id": "f1",
+     "name": "State Tuition Reimbursement",
+     "amount": 1000,
+     "status": "approved",
+     "kind": "reimbursement"
+    },
+    {
+     "id": "f2",
+     "name": "Grant",
+     "amount": 600,
+     "status": "applied",
+     "kind": "aid"
+    },
+    {
+     "id": "f3",
+     "name": "Scholarship",
+     "amount": 250,
+     "status": "received",
+     "kind": "aid"
+    }
+   ],
+   "classes": [
+    {
+     "id": "k1",
+     "code": "NET 1000",
+     "title": "Networks",
+     "credits": 4,
+     "school": "Test College",
+     "section": "#1",
+     "when": "Mon",
+     "rate": 200,
+     "status": "registered"
+    },
+    {
+     "id": "k2",
+     "code": "LIN 1000",
+     "title": "Linux",
+     "credits": 3,
+     "school": "Test College",
+     "section": "#2",
+     "when": "Tue",
+     "rate": 200,
+     "status": "planned"
+    },
+    {
+     "id": "k3",
+     "code": "WIN 1000",
+     "title": "Windows",
+     "credits": 3,
+     "school": "Test College",
+     "section": "#3",
+     "when": "Wed",
+     "rate": 210,
+     "status": "waitlist"
+    }
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "a1",
+   "title": "Pay tuition",
+   "due": "2026-12-10",
+   "done": false,
+   "note": "plan"
+  },
+  {
+   "id": "a2",
+   "title": "Old",
+   "due": "2026-11-01",
+   "done": true,
+   "note": ""
+  },
+  {
+   "id": "a3",
+   "title": "Undated",
+   "due": "",
+   "done": false,
+   "note": ""
+  }
+ ],
+ "trips": [
+  {
+   "id": "p1",
+   "name": "Course",
+   "location": "Base X",
+   "start": "2026-12-01",
+   "end": "2026-12-05",
+   "lodgingRate": 100,
+   "mieRate": 60,
+   "advance": 200,
+   "status": "planned",
+   "expenses": [
+    {
+     "id": "e1",
+     "date": "2026-12-01",
+     "category": "Lodging",
+     "amount": 480,
+     "paidWith": "gtc",
+     "receipt": true,
+     "note": ""
+    },
+    {
+     "id": "e2",
+     "date": "2026-12-01",
+     "category": "Airfare",
+     "amount": 300,
+     "paidWith": "personal",
+     "receipt": false,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "applied": [],
+ "wishes": [
+  {
+   "id": "w1",
+   "name": "Headphones",
+   "price": 180,
+   "addedAt": "2026-11-20T08:00:00.000Z",
+   "link": "",
+   "status": "waiting",
+   "decidedOn": ""
+  },
+  {
+   "id": "w2",
+   "name": "Keyboard",
+   "price": 120,
+   "addedAt": "2026-11-15T12:00:00.000Z",
+   "link": "",
+   "status": "waiting",
+   "decidedOn": ""
+  },
+  {
+   "id": "w3",
+   "name": "Jacket",
+   "price": 90,
+   "addedAt": "2026-11-01T12:00:00.000Z",
+   "link": "",
+   "status": "skipped",
+   "decidedOn": "2026-11-04"
+  }
+ ],
+ "subscriptions": [
+  {
+   "id": "u1",
+   "name": "Gym",
+   "amount": 25,
+   "every": "2 weeks",
+   "next": "2026-11-12",
+   "note": ""
+  },
+  {
+   "id": "u2",
+   "name": "Music app",
+   "amount": 11,
+   "every": "month",
+   "next": "2026-12-01",
+   "note": ""
+  },
+  {
+   "id": "u3",
+   "name": "Cloud storage",
+   "amount": 60,
+   "every": "year",
+   "next": "2026-03-09",
+   "note": ""
+  }
+ ]
+}
